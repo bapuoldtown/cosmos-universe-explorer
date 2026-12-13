@@ -1,1 +1,16 @@
-{"name":"cosmos-universe-explorer","private":true,"type":"module","scripts":{"build":"wasm-pack build --target web --out-dir pkg && vite build","dev":"vite"},"dependencies":{"three":"0.170.0"},"devDependencies":{"vite":"6.1.0","wasm-pack":"0.13.1"}}
+{
+  "name": "cosmos-universe-explorer",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "curl --proto \"=https\" --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y --profile minimal --default-toolchain 1.92.0 --target wasm32-unknown-unknown && export PATH=\"$HOME/.cargo/bin:$PATH\" && wasm-pack build --target web --out-dir pkg && vite build",
+    "dev": "vite"
+  },
+  "dependencies": {
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "vite": "6.1.0",
+    "wasm-pack": "0.13.1"
+  }
+}
